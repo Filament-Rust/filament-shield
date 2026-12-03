@@ -1,0 +1,10 @@
+[package]
+name = "filament-shield"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+rust-version = "1.99"
+description = "Roles and permissions for panel resources. Unofficial Filament Rust plugin."
+repository = "https://github.com/Filament-Rust/filament-shield"
+
+[dependencies]
